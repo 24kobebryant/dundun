@@ -25,7 +25,7 @@ Paw icon → 宠物 → 添加宠物… takes a few photos and hands them to you
 ## Good to know
 
 - Making a pet needs Codex 0.122.0 or Claude Code 2.1.101, or later, Python 3.9 or later, and macOS 12 or later on Apple silicon. Codex alone is enough; Claude Code has no image tool of its own.
-- Requires macOS 11 or later. Developed on one Intel Mac; the Apple silicon build compiles but has not been run.
+- Requires macOS 11 or later. Developed on one Intel Mac; on Apple silicon it has only been built and smoke-tested by the automatic check on GitHub, not used day to day.
 - The app itself makes no network connections. Connecting Claude Code adds hooks to `~/.claude/settings.json` after a backup; the menu removes them again.
 - Codex sessions are not supported yet. Walking is the hardest action and does not work out for every pet; a pet without it stays in place and can be dragged. What the photo tool can and cannot do: [known-limits.md](pet-skill/references/known-limits.md).
 

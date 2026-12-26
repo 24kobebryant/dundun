@@ -98,7 +98,7 @@ xattr -dr com.apple.quarantine /Applications/DunDun.app
 
 - 界面只有中文。
 - 只能感知 Claude Code 的会话，还不支持 Codex 的会话。
-- 主要在一台 Intel Mac 上开发和测试。Apple 芯片的版本能编出来，但没有实际跑过，遇到问题请提 issue。
+- 主要在一台 Intel Mac 上开发和测试。Apple 芯片只在 GitHub 的自动检查里编译和试跑过，还没有人在自己的机器上长期用过，也没在上面从照片完整做过一只，遇到问题请提 issue。
 - 部分会话名和项目名，以及点气泡时在 Claude 桌面应用里打开哪个会话，靠的是 Claude 没有公开说明的内部格式。它更新以后，气泡可能会少写几个字，点了可能只把 Claude 带到前面，不影响别的功能。
 - 用照片做宠物还在早期，做不好的动作会被去掉，不会硬放进来。走路最难，不保证每只都做得出来；没做成的宠物会待在原地，可以拖着它换地方，制作时窗口里会提前说。做出来的走路，放大看偶尔有一两帧腿不太对，正常大小不显眼。Q 版没有走路。试过和没试过的都列在 [known-limits.md](pet-skill/references/known-limits.md)。
 - 只支持猫和狗。
