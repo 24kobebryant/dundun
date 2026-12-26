@@ -1,0 +1,133 @@
+{
+ "format": "deskpets-1",
+ "id": "dami-chibi",
+ "displayName": "Dami",
+ "description": "示例宠物：Q 版橘猫",
+ "spritesheetPath": "idle.png",
+ "spritesheet2xPath": "idle@2x.png",
+ "cell": [
+  192,
+  208
+ ],
+ "columns": 8,
+ "rows": [
+  {
+   "state": "idle",
+   "frames": 2,
+   "durations": [
+    1600,
+    120
+   ],
+   "play": "loop",
+   "columns": 8,
+   "cell": [
+    192,
+    208
+   ],
+   "sheet": "idle.png",
+   "row": 0,
+   "anchor": [
+    104.82,
+    200.97
+   ],
+   "sitHeight": 193.94,
+   "sheet2x": "idle@2x.png",
+   "scale": 1.0
+  },
+  {
+   "state": "waving",
+   "frames": 59,
+   "durations": [
+    40,
+    40,
+    40,
+    40,
+    200,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    120,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    80,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40
+   ],
+   "play": "once",
+   "columns": 8,
+   "cell": [
+    192,
+    208
+   ],
+   "sheet": "waving.png",
+   "row": 0,
+   "anchor": [
+    109.34,
+    200.48
+   ],
+   "sitHeight": 189.94,
+   "sheet2x": "waving@2x.png",
+   "scale": 1.0211
+  }
+ ],
+ "idle": {
+  "restFrame": 0,
+  "breath": {
+   "periodMs": 4000,
+   "scaleY": 0.01
+  },
+  "blinkFrames": [
+   1
+  ],
+  "blinkFrameMs": 120,
+  "blinkEveryMs": [
+   3000,
+   7000
+  ]
+ }
+}

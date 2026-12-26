@@ -1,0 +1,162 @@
+{
+ "loop": true,
+ "tick": 40,
+ "steps": [
+  {
+   "key": 0,
+   "hold": 120,
+   "move": 120,
+   "ease": "linear"
+  },
+  {
+   "key": 1,
+   "hold": 0,
+   "move": 120,
+   "ease": "linear"
+  },
+  {
+   "key": 2,
+   "hold": 120,
+   "move": 120,
+   "ease": "linear"
+  },
+  {
+   "key": 3,
+   "hold": 0,
+   "move": 120,
+   "ease": "linear"
+  },
+  {
+   "key": 4,
+   "hold": 160,
+   "move": 120,
+   "ease": "linear"
+  },
+  {
+   "key": 5,
+   "hold": 0,
+   "move": 120,
+   "ease": "linear"
+  },
+  {
+   "key": 6,
+   "hold": 120,
+   "move": 120,
+   "ease": "linear"
+  },
+  {
+   "key": 7,
+   "hold": 0,
+   "move": 120,
+   "ease": "linear"
+  },
+  {
+   "key": 0,
+   "hold": 120,
+   "move": 120,
+   "ease": "linear"
+  },
+  {
+   "key": 1,
+   "hold": 0,
+   "move": 120,
+   "ease": "linear"
+  },
+  {
+   "key": 2,
+   "hold": 120,
+   "move": 120,
+   "ease": "linear"
+  },
+  {
+   "key": 3,
+   "hold": 0,
+   "move": 120,
+   "ease": "linear"
+  },
+  {
+   "key": 4,
+   "hold": 160,
+   "move": 120,
+   "ease": "linear"
+  },
+  {
+   "key": 5,
+   "hold": 0,
+   "move": 120,
+   "ease": "linear"
+  },
+  {
+   "key": 6,
+   "hold": 120,
+   "move": 120,
+   "ease": "linear"
+  },
+  {
+   "key": 7,
+   "hold": 0,
+   "move": 120,
+   "ease": "linear"
+  },
+  {
+   "key": 0,
+   "hold": 520,
+   "move": 0,
+   "ease": "linear"
+  },
+  {
+   "key": 0,
+   "hold": 120,
+   "move": 120,
+   "ease": "linear"
+  },
+  {
+   "key": 1,
+   "hold": 0,
+   "move": 120,
+   "ease": "linear"
+  },
+  {
+   "key": 2,
+   "hold": 120,
+   "move": 120,
+   "ease": "linear"
+  },
+  {
+   "key": 3,
+   "hold": 0,
+   "move": 120,
+   "ease": "linear"
+  },
+  {
+   "key": 4,
+   "hold": 160,
+   "move": 120,
+   "ease": "linear"
+  },
+  {
+   "key": 5,
+   "hold": 0,
+   "move": 120,
+   "ease": "linear"
+  },
+  {
+   "key": 6,
+   "hold": 120,
+   "move": 120,
+   "ease": "linear"
+  },
+  {
+   "key": 7,
+   "hold": 0,
+   "move": 120,
+   "ease": "linear"
+  },
+  {
+   "key": 0,
+   "hold": 800,
+   "move": 0,
+   "ease": "linear"
+  }
+ ]
+}

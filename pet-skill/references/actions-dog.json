@@ -1,0 +1,167 @@
+{
+ "species": "dog",
+ "note": "order: draw in this order. Realistic style skips the ones marked chibi_only, chibi style the ones marked realistic_only. make_prompt.py --out prints what to attach.",
+ "order": [
+  "wave8",
+  "waveA8",
+  "work8",
+  "wait8",
+  "pant8",
+  "review8",
+  "idle8",
+  "turn8",
+  "stretch8",
+  "lie8",
+  "roll8",
+  "fail8",
+  "jump8"
+ ],
+ "actions": {
+  "wave8": {
+   "state": "waving",
+   "view": "sit",
+   "what": "sitting upright and offering one front paw to the viewer (\"give paw\")",
+   "frames": "- Frame 1: the neutral pose of image 1: both front paws on the ground, head up.\n- Frame 2: the front paw on the LEFT side of the picture leaves the ground and is lifted a little, wrist bent.\n- Frame 3: that paw is raised to chest height, held out to the left of the chest so its outline is seen against the empty background.\n- Frame 4: the paw is raised to shoulder height, out to the side, the pads turning toward the viewer.\n- Frame 5: the paw at its highest, about cheek height, held out to the side of the head, pads facing the viewer (the hello pose).\n- Frame 6: the paw tips a little inward toward the face (a small waving movement); the head tilts very slightly toward the paw.\n- Frame 7: the paw is lowered to chest height again, still out to the side.\n- Frame 8: the paw is almost back on the ground, just above it: one small step before frame 1, so the sequence loops.\n- Only the lifted foreleg moves (plus the very slight head tilt in frame 6). When the paw is lifted, exactly ONE front paw stands on the ground and the spot where the lifted paw stood is empty.",
+   "slow_motion": false,
+   "realistic_only": false,
+   "fallback": "skip the action",
+   "chibi_only": true
+  },
+  "waveA8": {
+   "state": "waving",
+   "view": "sit",
+   "what": "sitting upright and slowly raising one front paw from the ground up to a hello pose (slow motion)",
+   "frames": "This is SLOW MOTION: the paw rises a little more in each frame, in 7 equal small steps along one smooth arc, never jumping. From one frame to the next the paw moves by about one and a half times its own length, up and outward at the same time.\n- Frame 1: the neutral pose of image 1: both front paws on the ground.\n- Frame 2: the front paw on the LEFT side of the picture is 1/7 of the way up, toes pointing down, the leg a little bent, the paw already a little further LEFT than where it stood.\n- Frame 3: the paw 2/7 of the way up; the elbow has started to move out; the paw hangs over the left edge of the body, half of it against the empty background.\n- Frame 4: the paw 3/7 of the way up, hanging just outside the left edge of the body against the empty background, toes pointing down.\n- Frame 5: the paw 4/7 of the way up, held out to the left, the forearm sloping down and outward, toes pointing outward.\n- Frame 6: the paw 5/7 of the way up (shoulder height), forearm level, pads starting to turn toward the viewer.\n- Frame 7: the paw 6/7 of the way up (chin height), forearm pointing up, pads toward the viewer.\n- Frame 8: the paw at the top (cheek height), held out to the side of the head, pads facing the viewer: the hello pose.\n- The lifted leg has the same length and thickness in every frame, and its paw can be seen completely in every frame.\n- Only the lifted foreleg moves. The head, eyes, body and tail are identical in all 8 frames. From frame 2 on, exactly ONE front paw stands on the ground.",
+   "slow_motion": true,
+   "realistic_only": true,
+   "fallback": "use wave8 alone with interpolation"
+  },
+  "work8": {
+   "state": "working",
+   "view": "sit",
+   "what": "sitting upright and busily pawing at the ground with its two front paws, one after the other, like digging in slow motion",
+   "frames": "The head is lowered a little, looking down at its two front paws, and stays in exactly the same position in all 8 frames. The body stays tall and upright (no hunching).\n- Frame 1: both front paws flat on the ground, side by side.\n- Frame 2: the front paw on the LEFT side of the picture is half a paw-height above the ground: the wrist bends a little, the toes hang down.\n- Frame 3: that paw at the top of its small lift: one paw-height above the ground, directly above its own spot, the wrist bent forward, the whole paw hanging down from it.\n- Frame 4: that paw coming down again, half a paw-height above the ground, as in frame 2.\n- Frame 5: both front paws on the ground again, the left-side paw pressing down with toes spread.\n- Frame 6: the front paw on the RIGHT side of the picture is half a paw-height above the ground, in the same way.\n- Frame 7: the right-side paw at the top of its small lift, one paw-height above the ground, the whole paw hanging down from the bent wrist.\n- Frame 8: the right-side paw coming down again, half a paw-height above the ground: one small step before frame 1, so the sequence loops.\n- A lifted paw is a complete paw: as wide and as tall as the paw on the ground beside it, rounded at the lower end, all four toes with their claws clearly visible. It is never a leg that ends flat, short or without toes. Only empty background or the pet's own fur lies between it and the ground.\n- The lift is small and low. Only the two forelegs move. No hole, no dirt, no object: only the paws move.",
+   "slow_motion": false,
+   "realistic_only": false,
+   "fallback": "quiet sitting made in code"
+  },
+  "wait8": {
+   "state": "waiting",
+   "view": "sit",
+   "what": "sitting upright, looking at the viewer expectantly, wagging its tail and giving one small bark",
+   "frames": "- Frame 1: the neutral pose of image 1, looking at the viewer, mouth closed.\n- Frame 2: the head lifts a little and starts to tilt to one side, eyes bright; the tail swings a little to the LEFT side of the picture.\n- Frame 3: the head tilted clearly to one side (the classic curious head tilt); the tail at the left end of its wag.\n- Frame 4: the mouth opens slightly, starting a small bark; head still tilted; the tail swings back through the middle.\n- Frame 5: the bark at its widest: mouth open, pink tongue and teeth just visible; the tail at the RIGHT end of its wag.\n- Frame 6: the mouth closing; the head starts to straighten; the tail swings back toward the middle.\n- Frame 7: mouth closed, head almost upright; the tail a little left of the middle.\n- Frame 8: head upright, tail almost back where it is in image 1: one small step before frame 1, so the sequence loops.\n- Only the head, the mouth and the tail move. The wag is a sideways sweep of the tail along the ground or just above it; a short or curled tail wags from its base without changing its shape. Both front paws stay on the ground side by side in all 8 frames.",
+   "slow_motion": false,
+   "realistic_only": false,
+   "fallback": "quiet sitting made in code"
+  },
+  "review8": {
+   "state": "review",
+   "view": "sit",
+   "what": "sitting upright, lowering the head and carefully looking something over on the ground in front of it",
+   "frames": "- The head stays turned toward the viewer in all 8 frames: both eyes, the whole nose and both sides of the muzzle can be seen in every frame. It is never seen from the side or three-quarters.\n- Frame 1: the neutral pose of image 1, looking at the viewer.\n- Frame 2: the head one third of the way down, eyes looking down at the ground in front of the paws.\n- Frame 3: the head two thirds of the way down, looking straight down in front of itself.\n- Frame 4: the head at its lowest, still in the middle, ears forward, concentrating.\n- Frame 5: the head as low as in frame 4, moved a little toward the LEFT side of the picture (about half the width of the muzzle), eyes looking down-left.\n- Frame 6: the head as low as in frame 4, moved a little toward the RIGHT side of the picture (about half the width of the muzzle), eyes looking down-right.\n- Frame 7: back in the middle, the head two thirds of the way down, eyes coming up.\n- Frame 8: the head one third of the way down, looking at the viewer: one small step before frame 1, so the sequence loops.\n- Only the head and neck move, and only a little from one frame to the next: the nose never moves further than the length of the muzzle between two frames. The outline of the neck is soft, plain fur. The body stays tall and upright (no hunching, no crouching). Both front paws stay on the ground side by side in all 8 frames.",
+   "slow_motion": false,
+   "realistic_only": false,
+   "fallback": "quiet sitting made in code"
+  },
+  "idle8": {
+   "state": "idle",
+   "view": "sit",
+   "what": "sitting upright and calmly looking at the viewer, with a slow blink, a small ear movement and one lazy wag of the tail",
+   "frames": "- Frame 1: the neutral pose of image 1, eyes fully open, mouth closed.\n- Frame 2: the eyelids half closed.\n- Frame 3: both eyes completely shut (a calm slow blink): the upper lid lies on the lower lid as one soft, slightly curved dark line; face relaxed.\n- Frame 4: the eyelids half open again.\n- Frame 5: eyes fully open; the ear on the LEFT side of the picture lifts slightly at its base (a small ear movement; the ear keeps its own shape).\n- Frame 6: the ear back to normal; the tail starts a slow sweep to one side.\n- Frame 7: the tail at the end of that small sweep.\n- Frame 8: the tail almost back where it is in image 1: one small step before frame 1, so the sequence loops.\n- Only the eyelids, that one ear and the tail move. The head does not turn or tilt. Both front paws stay on the ground in all 8 frames.",
+   "slow_motion": false,
+   "realistic_only": false,
+   "fallback": "keep the drawn blink and leave the tail out: \"idle_parts\" in pet.json (references/pet-json.md)"
+  },
+  "turn8": {
+   "state": "turn",
+   "view": "side",
+   "cols": 4,
+   "rows": 2,
+   "canvas": "Landscape canvas (3:2).",
+   "intro": "the same {species} shown 8 times in a grid, getting up from its sitting pose and turning into a standing side view facing {fwd}. The 8 frames are 8 consecutive moments of ONE smooth, continuous movement; the sequence plays once from frame 1 to frame 8 (and is played backwards for sitting down).",
+   "consistency": "Consistency across the grid: the {species} is drawn at the same scale in all 8 frames: body length, leg length and head size never change. The paws on the ground stand on one horizontal baseline at the same height in every cell, and the {species} stays over the same spot of its cell. Only the pose changes, a little in each frame. Do not redraw the {species} larger or smaller from frame to frame.",
+   "frames": "State action: getting up, shown as 8 consecutive frames of ONE continuous movement taken at equal time intervals from a video. It starts in exactly the sitting pose of image 2 and ends in exactly the standing side view of image 1. First the sitting {species} turns round on the spot in small steps, then it stands up.\n- Frame 1: exactly the sitting pose of image 2, seen from the front.\n- Frame 2: still sitting, chest still toward the camera; the head has turned a third of the way toward the {fwd} of the picture.\n- Frame 3: still sitting; the head has turned two thirds of the way; chest and shoulders have begun to turn: the body is seen one third from the side. Both front legs are visible next to each other. {TAIL3}\n- Frame 4: still sitting; head almost in profile; the body is seen half from the side, half from the front: the flank and the folded hind leg begin to show, both front legs visible, one a little in front of the other. {TAIL4}\n- Frame 5: still sitting, head in profile; the body is seen three quarters from the side, haunches on the ground, front legs upright, the back sloping down; {TAIL5}\n- Frame 6: pure side view facing {fwd}: the haunches have just lifted off the ground, hind legs half unfolded, the back sloping, {TAIL6}; the front paws have not moved.\n- Frame 7: exactly half way between frame 6 and frame 8, not yet standing: the rump has risen only half of the way it still has to go, knees and hocks are clearly bent, the back still slopes down toward the rump, {TAIL7}.\n- Frame 8: exactly the standing pose of image 1.\n- The turn is spread evenly over frames 1 to 6. Frames 3, 4 and 5 are the important ones: they are true in-between views, neither a front view nor a side view. {TAILRULE}\n- All four legs can be found in every frame: the far front leg shows beside the near one and never disappears behind it.\n- No frame faces {back}. The hind feet stay on about the same spot of the cell in all 8 frames.",
+   "size": "Size: the standing {species} of frame 8 is about 68% of the width of its cell from the tip of the nose to the end of the tail; the sitting {species} of frame 1 is the same animal at the same scale (its head is exactly as large as in frame 8). The whole {species} stays inside its own cell.",
+   "no_ground_check": false,
+   "fallback": "leave the bad drawings out and let the program pass over them: \"skip\" in pet.json (references/pet-json.md); only then leave the turn out"
+  },
+  "stretch8": {
+   "state": "stretch",
+   "view": "side",
+   "cols": 2,
+   "rows": 4,
+   "canvas": "Square canvas (1:1).",
+   "intro": "the same {species} shown 8 times in a grid, doing one long lazy stretch, seen exactly from the side and facing {fwd}. The 8 frames are 8 consecutive moments of ONE smooth, continuous movement; after frame 8 the animation goes straight back to frame 1.",
+   "consistency": "Consistency across the grid: the {species} is drawn at the same scale in all 8 frames: body length, leg length and head size never change. The two hind paws stand on the same spot of the cell in every frame and all paws stand on one horizontal baseline at the same height in every cell. Only the pose changes. Do not redraw the {species} larger or smaller from frame to frame.",
+   "frames": "State action: a long lazy stretch (the classic {species} play-bow stretch with a yawn), in pure side view facing {FWD_UP}, shown as 8 consecutive frames of ONE continuous movement taken at equal time intervals from a video.\n- Frame 1: standing relaxed on all four legs, head level, looking {fwd} (the same standing {species} as in image 1).\n- Frame 2: the front paws slide forward a little and the chest starts to sink; the hips stay up.\n- Frame 3: the front legs reach further forward along the ground, elbows lowering, chest halfway down; the back slopes down from the hips to the shoulders.\n- Frame 4: the deep stretch: both front legs fully extended forward and flat along the ground, toes spread; chest and chin close to the ground; hips high, hind legs nearly straight; the tail level behind the hips.\n- Frame 5: the same deep stretch, hips pushed slightly further back and up; the mouth begins to open in a yawn, eyes closing.\n- Frame 6: the yawn at its widest: mouth wide open, pink tongue visible, eyes shut; still in the deep stretch, the chest just beginning to lift.\n- Frame 7: mouth closed again; the {species} pulls itself forward and up: chest rising, front legs coming back under the shoulders, back almost level.\n- Frame 8: almost back in the relaxed standing pose of frame 1, one small step before it, so the sequence loops.\n- The tail moves very little: it hangs low in frames 1, 2 and 8 and is held level behind the hips, at the same height, in frames 3 to 7. It never stands up; exactly one tail in every frame.\n- The two front legs move together, side by side: the near one is always a little in front of the far one, the far one shows beside it in every frame.\n- The two hind paws stay planted on exactly the same spot in all 8 frames: the {species} does not walk. All paws stand on one horizontal baseline at the same height in every cell. Frames with the low stretched pose simply have more empty space above the {species}. In the deep-stretch frames the {species} is at most 85% of the cell width.\n{PROFILE}",
+   "size": "Size: the standing {species} of frames 1 and 8 is about 68% of the width of its cell from the tip of the nose to the end of the tail; the fully stretched {species} is longer but at most 85% of the cell width. The whole {species}, including nose, ear tips, raised tail and every paw, stays inside its own cell.",
+   "no_ground_check": false,
+   "fallback": "skip the action"
+  },
+  "roll8": {
+   "state": "roll",
+   "view": "side",
+   "cols": 2,
+   "rows": 4,
+   "canvas": "Square canvas (1:1).",
+   "intro": "the same {species} shown 8 times in a grid, rolling from its side onto its back on the spot, seen from a low camera at its side. The 8 frames are 8 consecutive moments of ONE smooth, slow movement; the sequence is played forward, and then backward for rolling back.",
+   "consistency": "Consistency across the grid: the {species} is drawn at the same scale in all 8 frames: body length, leg length and head size never change. It stays on the same spot of its cell, head at the {fwd} end and tail at the {back} end, and the part of the body touching the ground rests on one horizontal baseline at the same height in every cell. Only the rotation of the body around its long axis and the legs change. Do not redraw the {species} larger or smaller from frame to frame.",
+   "frames": "State action: from lying on its side the {species} puts its head down and rolls onto its back, relaxed and playful, shown as 8 consecutive frames of ONE continuous movement in equal small steps. The camera is fixed, low, level with the {species}, looking at it from the side. In every frame the {species}'s head is at the {FWD_UP} end and its tail at the {BACK_UP} end of the cell; the {species} rolls on the spot around its own long axis and does not travel.\n- Frame 1: lying on its side, belly and all four legs toward the camera, legs slightly bent; the neck almost flat, the head in profile, held a hand's width above the ground, looking {fwd}.\n- Frame 2: the same body; the head has sunk half of the way to the ground and has turned a third of the way toward the camera.\n- Frame 3: the same body; the cheek lies on the ground, the face two thirds turned toward the camera.\n- Frame 4: starting to roll: the belly turns upward by a fifth of the way, the upper front leg and the upper hind leg lift a little; the cheek stays on the ground.\n- Frame 5: two fifths of the way: both upper legs clearly off the ground, bent; the lower legs still on the ground.\n- Frame 6: three fifths of the way: the belly faces up and toward the camera, all four paws in the air, bent and relaxed; the side of the head rests on the ground, the chin begins to turn up.\n- Frame 7: four fifths of the way: nearly on its back, the head turned further with the body, the back of the head on the ground.\n- Frame 8: on its back: belly up, the four paws curled in the air above the body, head upside-down, looking at the camera.\n- From frame 4 to frame 8 the body turns by the same small angle in every frame; it never flips from side to back in one step. Every leg can be followed from frame to frame, and the markings on the back slowly disappear behind the body.\n- In all 8 frames the head rests on the ground or is at most a hand's width above it. The {species} never raises its head or sits up.",
+   "size": "Size: each {species}'s full length from the nose to the end of the tail is about 75% of the width of its cell, and with its paws in the air it is at most 80% of the cell height. The whole {species}, including ears, tail tip and every paw, stays inside its own cell.",
+   "no_ground_check": false,
+   "fallback": "skip the action",
+   "after": {
+    "grid": "lie8",
+    "frame": 7
+   }
+  },
+  "fail8": {
+   "state": "failed",
+   "view": "side",
+   "cols": 2,
+   "rows": 4,
+   "canvas": "Square canvas (1:1).",
+   "intro": "the same {species} shown 8 times in a grid, disappointed after a failure: it droops, lies down and sighs, seen exactly from the side and facing {fwd}. The 8 frames are 8 consecutive moments of ONE smooth, continuous movement; the animation plays once and holds frame 8.",
+   "consistency": "Consistency across the grid: the {species} is drawn at the same scale in all 8 frames: body length, leg length and head size never change. The hind paws stay on the same spot of the cell in every frame, and the paws and the parts of the body touching the ground rest on one horizontal baseline at the same height in every cell. Only the pose changes. Do not redraw the {species} larger or smaller from frame to frame.",
+   "frames": "State action: disappointed and deflated after a failure: the {species} lets its head hang and slowly lies down until its chin rests on its paws, in pure side view facing {FWD_UP}, shown as 8 consecutive frames of ONE continuous movement in equal small steps.\n- Frame 1: standing on all four straight legs, head lowered to the height of the back, tail hanging down (a sad, tired stance).\n- Frame 2: the front legs start to bend at the elbows: the chest has sunk by a third of its way to the ground; the hind legs still straight; head low.\n- Frame 3: the elbows almost on the ground, the front paws a little further forward, the chest two thirds of the way down; the rump still high.\n- Frame 4: elbows and chest on the ground, front legs stretched forward; the hind legs have begun to bend, the rump has come down by a third.\n- Frame 5: the hind legs half folded, the rump two thirds of the way down; the head as high as in frame 4.\n- Frame 6: lying on its belly, hind legs folded, front legs stretched forward, tail on the ground; the head still held up, but low, the neck slanting forward.\n- Frame 7: the same lying body; the head has sunk half of the way to the front paws.\n- Frame 8: chin resting on the front paws, eyes half closed, ears flat (the animation holds this last pose; it does not loop).\n- No step is bigger than the others: from frame 1 to frame 4 the chest comes down by a third each time, from frame 3 to frame 6 the rump comes down by a third each time, from frame 6 to frame 8 the head comes down by a half each time.\n- The hind paws stay on the same spot in all 8 frames. No red X, no tears, no symbols. One horizontal baseline at the same height in every cell.\n{PROFILE}",
+   "size": "Size: the standing {species} of frame 1 is about 68% of the width of its cell from the tip of the nose to the end of the tail; the lying {species} with its front legs and tail stretched out is longer but at most 85% of the cell width. Lying frames simply have more empty space above the {species}. The whole {species}, including nose, ear tips, tail tip and every paw, stays inside its own cell.",
+   "no_ground_check": false,
+   "fallback": "use the front base with drooped head made in code (not written yet); otherwise skip"
+  },
+  "jump8": {
+   "state": "jumping",
+   "view": "side",
+   "cols": 4,
+   "rows": 2,
+   "canvas": "Landscape canvas (3:2), e.g. 1536x1024.",
+   "intro": "the same {species} shown 8 times in a grid, making one happy jump straight up on the spot, seen exactly from the side and facing {fwd}. The 8 frames are 8 consecutive moments of ONE smooth, continuous movement; the animation plays once from frame 1 to frame 8.",
+   "consistency": "Consistency across the grid: the {species} is drawn at the same scale in all 8 frames: body length, leg length and head size never change. Every cell has the same invisible ground line at the same height. The {species} stays over the same spot of the cell horizontally; only its pose and its height above the ground line change. Do not redraw the {species} larger or smaller from frame to frame, and do not re-center an airborne {species} vertically.",
+   "frames": "State action: a happy jump straight up on the spot, in pure side view facing {FWD_UP}, shown as 8 consecutive frames of ONE continuous movement taken at equal time intervals from a video.\n- Frame 1: crouching low, hind legs folded, looking up, ready to spring; all paws on the ground.\n- Frame 2: pushing off: hind legs extending, front paws leaving the ground, body stretching upward at a steep angle, hind paws still on the ground.\n- Frame 3: airborne and rising: body stretched long and diagonal, front paws reaching up, hind paws just off the ground.\n- Frame 4: the highest point: the whole {species} well above the ground, body stretched, front paws reaching up, hind legs trailing.\n- Frame 5: starting to fall: the body levelling out, front legs reaching down toward the ground.\n- Frame 6: the front paws touch the ground first, hindquarters still in the air.\n- Frame 7: all four paws on the ground, legs bent deep, absorbing the landing in a low crouch.\n- Frame 8: rising from the crouch into a relaxed standing pose, looking {fwd}.\n- Vertical position matters: every cell has the same invisible ground line at the same height, about 8% above the bottom of the cell. In frames 1, 2, 7 and 8 the paws stand on that line. In frames 3, 4 and 5 the {species} is clearly in the air; at the highest point the lowest paw is about one body-height above the ground line. Do not move an airborne {species} down to the ground line.\n- Strict side view (profile) in every frame: the head is at the {FWD_UP} (or upper {fwd}) end of the body and faces {fwd}, not the camera; the tail is at the {BACK_UP} end. No frame faces {back}.",
+   "size": "Size: each cell is taller than wide. The standing {species} of frame 8 is about 65% of the width of its cell from the tip of the nose to the end of the tail and only about a third of the cell height; in the frames where the {species} is on the ground the upper part of the cell is simply empty. The whole {species}, including nose, ear tips, tail tip and every paw, stays inside its own cell in every frame, also at the highest point of the jump.",
+   "no_ground_check": true,
+   "fallback": "a small hop made in code from the front base (not written yet); otherwise skip"
+  },
+  "pant8": {
+   "state": "pant",
+   "view": "sit",
+   "what": "sitting upright, happily panting with its tongue out, then closing its mouth again",
+   "frames": "- Frame 1: the neutral pose of image 1, mouth closed.\n- Frame 2: the mouth opens a little, the corners of the mouth pulled back (the start of a happy dog face).\n- Frame 3: mouth open, the pink tongue coming out over the lower front teeth.\n- Frame 4: panting: mouth open wide and relaxed, tongue hanging out, eyes soft and slightly narrowed; the chest a little fuller.\n- Frame 5: panting: the same open mouth, the tongue a little further out, the chest a little less full.\n- Frame 6: panting as in frame 4; the head tilts very slightly to one side.\n- Frame 7: the tongue going back in, the mouth half closed, head straight again.\n- Frame 8: mouth almost closed: one small step before frame 1, so the sequence loops.\n- Only the mouth, the tongue and the very slight head tilt change. The tongue must be clearly visible in frames 3 to 6. Both front paws stay on the ground side by side in all 8 frames. No drool.",
+   "slow_motion": false,
+   "realistic_only": false,
+   "fallback": "skip the action"
+  },
+  "lie8": {
+   "state": "roll",
+   "view": "side",
+   "cols": 2,
+   "rows": 4,
+   "canvas": "Square canvas (1:1).",
+   "intro": "the same {species} shown 8 times in a grid, lying down from standing: it lowers itself and tips onto its side, seen exactly from the side and facing {fwd}. The 8 frames are 8 consecutive moments of ONE smooth, slow movement; the sequence is played once forward, and later backward for getting up.",
+   "consistency": "Consistency across the grid: the {species} is drawn at the same scale in all 8 frames: body length, leg length and head size never change. The {species} does not travel; the paws and the parts of the body touching the ground rest on one horizontal baseline at the same height in every cell. Only the pose changes. Do not redraw the {species} larger or smaller from frame to frame.",
+   "frames": "State action: lying down, relaxed, shown as 8 consecutive frames of ONE continuous movement taken at equal time intervals from a video. In every frame the head is at the {FWD_UP} end and the tail at the {BACK_UP} end of the cell. Every leg can be followed from frame to frame.\n- Frame 1: exactly the standing side view of image 1.\n- Frame 2: all four legs bend: the whole body sinks straight down by a third of the leg length, the back stays nearly level, the hindquarters a little lower than the shoulders; head up, in profile. The paws have not moved.\n- Frame 3: a deep crouch: all four legs folded, the belly and the elbows a hand's width above the ground, the front paws a little further forward, the hind legs folded beside the body; head up, in profile.\n- Frame 4: down on the ground: lying upright on its belly, front legs stretched forward, hind legs folded, head up, in profile.\n- Frame 5: the hip tips onto its side: both hind legs now point toward the camera; the chest still upright; the neck begins to lower, the head is at three quarters of its height in frame 4.\n- Frame 6: the shoulder has followed: lying on its side, belly and legs toward the camera; the head is at half its height in frame 4, the neck slanting forward.\n- Frame 7: on its side, all four legs relaxed toward the camera; the head is only a hand's width above the ground, the neck almost flat, the face turning toward the camera.\n- Frame 8: lying relaxed on its side, belly and all four legs toward the camera, legs slightly bent, head low and looking at the camera, tail on the ground at the {BACK_UP} end.\n- Exactly four legs and one tail in every frame. A low pose simply leaves more empty space above the {species}.\n- From frame 4 to frame 8 the head sinks by the same small amount in every frame; it never drops from raised to the ground in one step.\n- It never sits: at no moment is the back steep with straight front legs. From frame 1 to frame 4 the back comes down by the same amount in every frame, and the length of the body on the picture stays almost the same.",
+   "size": "Size: the standing {species} of frame 1 is about 68% of the width of its cell from the tip of the nose to the end of the tail; the {species} lying on its side is longer but at most 85% of the cell width. Lying frames simply have more empty space above the {species}. The whole {species}, including nose, ear tips, tail tip and every paw, stays inside its own cell.",
+   "no_ground_check": false,
+   "fallback": "leave the roll out"
+  }
+ }
+}

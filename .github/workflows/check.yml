@@ -1,0 +1,27 @@
+# 每次改动都在 GitHub 的两种 Mac（Apple 芯片、Intel）上编一遍，再把应用真的开起来查一遍
+name: check
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  mac:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-15, macos-15-intel]     # 前一个是 Apple 芯片
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v6
+      - run: ./build.sh
+      - run: python3 job-kit/test_kit.py samples/dami-chibi
+      - run: python3 tools/smoke-test.py build/CatPets.app --out smoke --tools
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: smoke-${{ matrix.os }}
+          path: smoke

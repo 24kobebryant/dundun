@@ -1,0 +1,54 @@
+{
+ "loop": true,
+ "tick": 40,
+ "steps": [
+  {
+   "key": 0,
+   "hold": 1280,
+   "move": 320,
+   "ease": "inout"
+  },
+  {
+   "key": 1,
+   "hold": 80,
+   "move": 320,
+   "ease": "inout"
+  },
+  {
+   "key": 2,
+   "hold": 80,
+   "move": 320,
+   "ease": "inout"
+  },
+  {
+   "key": 3,
+   "hold": 700,
+   "move": 400,
+   "ease": "inout"
+  },
+  {
+   "key": 4,
+   "hold": 120,
+   "move": 400,
+   "ease": "inout"
+  },
+  {
+   "key": 5,
+   "hold": 700,
+   "move": 360,
+   "ease": "inout"
+  },
+  {
+   "key": 6,
+   "hold": 80,
+   "move": 320,
+   "ease": "inout"
+  },
+  {
+   "key": 7,
+   "hold": 0,
+   "move": 280,
+   "ease": "inout"
+  }
+ ]
+}
